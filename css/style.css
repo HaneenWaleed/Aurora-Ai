@@ -1,0 +1,205 @@
+:root {
+    --aurora-bg: #050816;
+    --aurora-card: #0B1020;
+    --aurora-cyan: #59D8FF;
+    --aurora-cyan-2: #7BCBFF;
+    --aurora-violet: #8B5CF6;
+    --aurora-purple: #A855F7;
+    --foreground: oklch(98% .01 250);
+    --gray-text: oklch(72% .03 260);
+
+    /* ===== Alpha / glow variants ===== */
+    --aurora-cyan-15: rgba(89, 216, 255, 0.15);
+    --aurora-cyan-20: rgba(89, 216, 255, 0.20);
+    --aurora-cyan-30: rgba(89, 216, 255, 0.30);
+    --aurora-cyan-35: rgba(89, 216, 255, 0.35);
+    --aurora-cyan-40: rgba(89, 216, 255, 0.40);
+    --aurora-cyan-55: rgba(89, 216, 255, 0.55);
+    --aurora-cyan-60: rgba(89, 216, 255, 0.60);
+    --aurora-cyan-80: rgba(89, 216, 255, 0.80);
+
+    --aurora-violet-20: rgba(139, 92, 246, 0.20);
+    --aurora-violet-55: rgba(139, 92, 246, 0.55);
+    --aurora-violet-66: rgba(139, 92, 246, 0.66);
+
+    --aurora-purple-10: rgba(168, 85, 247, 0.10);
+    --aurora-purple-30: rgba(168, 85, 247, 0.30);
+    --aurora-purple-40: rgba(168, 85, 247, 0.40);
+    --aurora-purple-55: rgba(168, 85, 247, 0.55);
+
+    /* ===== Glass surfaces ===== */
+    --glass-bg: linear-gradient(135deg, rgba(255, 255, 255, 0.06), rgba(255, 255, 255, 0.02));
+    --glass-bg-strong: linear-gradient(135deg, rgba(255, 255, 255, 0.09), rgba(255, 255, 255, 0.03));
+    --glass-border: rgba(255, 255, 255, 0.08);
+    --glass-border-strong: rgba(255, 255, 255, 0.12);
+
+    /* ===== Signature gradients ===== */
+    --gradient-primary: linear-gradient(120deg, #59D8FF 0%, #A855F7 50%, #8B5CF6 100%);
+    --gradient-button: linear-gradient(90deg, #59D8FF 0%, #7BCBFF 50%, #A855F7 100%);
+    --gradient-animated: linear-gradient(120deg, #59D8FF, #A855F7, #8B5CF6, #59D8FF);
+    --gradient-line: linear-gradient(90deg, #59D8FF, #A855F7);
+    --gradient-line-v: linear-gradient(180deg, #59D8FF, #A855F7, transparent);
+    --gradient-icon: linear-gradient(135deg, #59D8FF, #A855F7);
+    --gradient-chart-fill: linear-gradient(180deg, rgba(89, 216, 255, 0.5), rgba(89, 216, 255, 0));
+
+    /* Ambient / aurora background blobs */
+    --gradient-aurora-1: radial-gradient(circle at 30% 30%, rgba(89, 216, 255, 0.33), transparent 60%),
+        radial-gradient(circle at 70% 60%, rgba(168, 85, 247, 0.33), transparent 60%);
+    --gradient-aurora-2: radial-gradient(circle, rgba(139, 92, 246, 0.40), transparent 60%);
+    --gradient-aurora-3: radial-gradient(circle, rgba(89, 216, 255, 0.27), transparent 60%);
+    --gradient-vignette: radial-gradient(ellipse at center, transparent 40%, #050816 90%);
+
+    /* ===== Shadows / glows ===== */
+    --glow-cyan: 0 0 40px rgba(89, 216, 255, 0.35), 0 0 80px rgba(89, 216, 255, 0.15);
+    --glow-violet: 0 0 40px rgba(168, 85, 247, 0.40), 0 0 80px rgba(139, 92, 246, 0.20);
+    --shadow-hero: 0 50px 120px -30px rgba(89, 216, 255, 0.35);
+    --shadow-card: 0 20px 60px -10px rgba(89, 216, 255, 0.35);
+    --shadow-cta: 0 30px 80px -20px rgba(89, 216, 255, 0.40);
+    --shadow-btn: 0 10px 40px -10px rgba(89, 216, 255, 0.60);
+}
+
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    
+}
+
+body {
+    font-family: 'Inter', sans-serif;
+    background: var(--aurora-bg);
+background-image:
+        linear-gradient(
+            var(--aurora-card) 1px,
+            transparent 1px
+        ),
+        linear-gradient(
+            90deg,
+            var(--aurora-card) 1px,
+            transparent 1px
+        );    
+        background-size: 70px 70px;
+        background-attachment: fixed;
+        height: 600vh;
+}
+
+/* light stars */
+#starsCanvas{
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    z-index: -1;
+    pointer-events: none;
+}
+/* end light stars */
+
+/* start light background */
+.light{
+    position: fixed;
+    inset: 0;
+    width: 100%;
+    z-index: -1;
+    pointer-events: none;
+    div{
+        width:700px;
+        height:500px;
+        border-radius:50%;
+        /* background:var(--aurora-violet); */
+    }
+    .first{
+        position: absolute;
+        top: 5%;
+        left: 3%;
+        filter: blur(300px);
+        background:var(--aurora-purple-30);
+    }
+    .second{
+        position: absolute;
+        top: 40%;
+        left: 60%;
+        filter: blur(300px);
+        background:var(--aurora-cyan-30);
+    }
+}
+/* end light background */
+
+/* cursor light */
+.cursor-light{
+    width:18px;
+    height:18px;
+    border-radius:50%;
+    background:var(--aurora-cyan-2);
+    filter:blur(3px);
+    box-shadow: 0px 0px 180px 30px var(--aurora-cyan-2);
+    position: fixed;
+    pointer-events: none;
+    z-index: 9999;
+}
+
+/* navbar style starting */
+nav{
+    width: 100%;
+    height: 10%;
+    background-color: transparent;
+    .container{
+        width: 73%;
+        margin: auto;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 20px;
+        .logo{
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            .icon{
+                width: 40px;
+                height: 40px;
+                border-radius: 50%;
+                background-image: url(/assets/images/icon.png);
+                background-size: 51px;
+                background-position: center;
+            }
+            h3{
+                color: white;
+                margin-left: 8px;
+                span{
+                    margin-left: 3px;
+                    background-image: var(--gradient-primary);
+                    -webkit-background-clip: text;
+                    background-clip: text;
+                    -webkit-text-fill-color: transparent;
+                }
+            }
+        }
+        .links{
+            ul{
+                display: flex;
+                list-style: none;
+                li{
+                    padding: 10px 16px;
+                    a{
+                        text-decoration: none;
+                        color: var(--gray-text);
+                    }
+                }
+            }
+        }
+        .getstarted{
+            span a{
+                text-decoration: none;
+                color: var(--gray-text);
+            }         
+            button{
+                padding: 15px 25px;
+                border-radius: 35px;
+                border: 0px;
+                text-transform: capitalize;
+                color: #050816;
+                background-image: var(--gradient-primary);
+                margin-left: 20px;
+            }
+        }
+    }
+}
