@@ -6,6 +6,8 @@
     <title>Aurora Ai</title>
     <link rel="icon" type="image/png" href="./assets/images/icon.png" />
     <link rel="stylesheet" href="./css/style.css">
+    <link rel="stylesheet" href="./css/nav.css ">
+    <link rel="stylesheet" href="./css/hero.css">
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/7.3.0/css/all.min.css" integrity="sha512-ApSLB1Pd3/bZN8fWB/RG9YhN/7bd9Hkf3AGaE2mPfebjrxagjuBtx2GcgdqIlJkUzwylBo61r9Xa9NmgBI0swA==" crossorigin="anonymous" referrerpolicy="no-referrer" />
 </head>
 <body>
@@ -19,7 +21,6 @@
     <div class="cursor-light"></div>
     <!-- end cursor light -->
     <!-- start nav bar -->
-    <!-- end nav bar -->
     <nav id="navbar">
         <div class="container nav">
             <div class="logo">
@@ -47,10 +48,46 @@
             <i class="fa-solid fa-bars"></i>
         </div>
         </div>
-
     </nav>
+    <!-- end nav bar -->
+    <!-- hero section start -->
+    <section class="hero">
+        <div class="hero-light">
+            <div class="one"></div>
+            <div class="two"></div>
+        </div>
+        <div class="container">
+            <div class="intro">
+                <span class="circle"></span>
+                Introducing Aurora Nova — the next generation model
+            </div>
+            <h1>
+                Build the Future
+                with <span class="ai" data-text="AI">AI</span>
+            </h1>
+            <p class="desc">
+                Aurora AI is the cinematic platform for teams shipping intelligent products — from agents and copilots to production-grade inference at planetary scale.
+            </p>
+            <div class="hero-btn">
+                <button class="start">
+                    <span class="cont">
+                        start building
+                    <i class="fa-solid fa-arrow-right"></i>
+                    </span>
+                    
+                </button>
+                <button class="watch">
+                    <i class="fa-solid fa-play"></i>
+                    watch the film
+                </button>
+            </div>
+        </div>
+    </section>
+    <!-- hero section end -->
     <!-- stars canvas -->
     <canvas id="starsCanvas"></canvas>
     <script src="./js/main.js"></script>
+    <script src="./js/nav.js"></script>
+    <script src="./js/hero.js"></script>
 </body>
 </html>
