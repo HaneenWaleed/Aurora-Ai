@@ -4,6 +4,7 @@ nav{
     height: 10%;
     background-color: transparent;
     position: fixed;
+    z-index: 99999;
     top: 16px;
     .container{
         width: 85%;
@@ -47,6 +48,15 @@ nav{
                     a{
                         text-decoration: none;
                         color: var(--gray-text);
+                        position: relative;
+                        &:hover::before{
+                            content: "";
+                            position: absolute;
+                            bottom: -3px;
+                            animation: width-grow 0.5s forwards;
+                            height: 1px;
+                            background-image: var(--gradient-primary);
+                        }
                     }
                 }
             }
@@ -202,4 +212,13 @@ nav{
     border: 1px solid #ffffff1f;
     border-radius: 50px;
     transition: 1s;
+}
+
+@keyframes width-grow {
+    from {
+        transform: scaleX(0);
+    }
+    to {
+        transform: scaleX(1);
+    }
 }
