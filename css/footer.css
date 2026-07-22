@@ -16,7 +16,7 @@ footer{
         backdrop-filter: blur(28px) saturate(160%);
         background: linear-gradient(135deg, #ffffff17, #ffffff08);
         border: 1px solid #ffffff1f;
-        padding: 30px;
+        padding: 40px  ;
         border-radius: 30px;
         margin: auto;
         .footer-top{

@@ -109,3 +109,13 @@ function animationCursor(){
 animationCursor();
 // end cursor light
 
+
+// progress bar
+const progressBar = document.querySelector(".pageHeight");
+window.addEventListener("scroll",()=>{
+    let scrollTop = window.scrollY;
+    let totalHeight = document.documentElement.scrollHeight;
+    let pageHeight = totalHeight - window.innerHeight;
+    let process = (scrollTop / pageHeight) *100;
+    progressBar.style.width = `${process}%`;
+});

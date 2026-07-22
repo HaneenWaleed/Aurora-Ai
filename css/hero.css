@@ -73,7 +73,6 @@
                 background-clip: text;
                 animation: glow  ease 1.5s alternate infinite;
                 transition: ease 1.5s;
-                /* filter: drop-shadow(0 0 15px var(--aurora-cyan-2)); */
             }
         }
         .desc{
@@ -85,7 +84,7 @@
             max-width: 600px;
         }
         .hero-btn{
-            .start{
+            /* .start{
                 padding: 15px 25px;
                 border-radius: 35px;
                 border: 0px;
@@ -115,11 +114,10 @@
                     filter: blur(10px);
                     background: linear-gradient(120deg,#59D8FF 0%,  #A855F7 33%, #8B5CF6 66% , #59D8FF 100%);
                     transition: ease 1s;
-                    /* animation: gradient  2s alternate infinite ; */
                     transform: skewX(-25deg) translateX(-30px);
                     animation: gradient 2s ease-in-out infinite alternate;
                 }
-            }
+            } */
             .watch{
                 padding: 15px 25px;
                 margin-left: 10px;
