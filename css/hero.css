@@ -229,6 +229,6 @@
         transform: skewX(-25deg) translateX(-30px);
     }
     to{
-        transform: skewX(-25deg) translateX(20px);
+        transform: skewX(-25deg) translateX(10px);
     }
 }
